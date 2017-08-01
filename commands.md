@@ -15,7 +15,7 @@ When you're working with the bot, you will exclusively be using the commands bel
 
 ### Available to everyone
 
-* `help`: If you lose your way, you can find it using this command
+* `help`: If you lose your way, you can find it using this command.
 
 ### "Manage Server" server permission required
 
