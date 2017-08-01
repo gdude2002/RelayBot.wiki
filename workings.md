@@ -15,6 +15,7 @@ The use of webhooks also allows the bot to send messages that mimic the username
 * Server setups where the bot cannot use webhooks are not supported.
 * The role colour of relayed users is not carried over, and there will be a `[Bot]` tag after their username.
 * Messages are relayed verbatim - if you don't want users to be able to mention `@everyone`, then remove that permission from the bot.
+* It is currently impossible to tell where a message was relayed from unless you are on every relayed channel yourself.
 
 ---
 
