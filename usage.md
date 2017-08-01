@@ -12,7 +12,8 @@ Once you've got RelayBot up and running on your server, you should set it up.
     * This can be done either by giving `Manage Webhooks` to it or its role directly on the channel, or `Manage Webhooks` to its role globally. The `Administrator` server permission will not work.
     * This is required on every server - make sure that RelayBot is able to manage webhooks on every server you have channels that need to be relayed.
 2. Ensure that you have the `Manage Server` permission on every server containing channels that need to be relayed.
-3. Use the `link` command to link each pair of channels together.
+3. If any relayed channel may contain NSFW content, remember to mark it and any channels it will be relayed to as NSFW [as per the Discord Community Guidelines](https://discordapp.com/guidelines).
+4. Use the `link` command to link each pair of channels together.
     * One channel may be linked to multiple other channels, if you wish.
 
 ---
