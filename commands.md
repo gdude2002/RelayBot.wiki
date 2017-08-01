@@ -19,6 +19,10 @@ When you're working with the bot, you will exclusively be using the commands bel
 
 ### "Manage Server" server permission required
 
+
+* `config [option] [value]`: View or change the configuration for the current server.
+    * Omit both arguments to get an overview of the server's settings.
+    * Give an option but omit the value to get information on that setting and what it does.
 * `link <channel ID> [channel ID]`: Link two channels together for relaying.
     * Omit the second argument to use the channel you're running the command in.
     * You must have "Manage Server" on every server containing a channel you need to relay.
