@@ -1,4 +1,4 @@
-[[← Usage|usage]] | [Home](https://github.com/gdude2002/RelayBot/wiki) | [[Sections →|sections]]
+[[← Usage|usage]] | [Home](https://github.com/gdude2002/RelayBot/wiki)
 
 ---
 
