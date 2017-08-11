@@ -16,6 +16,7 @@ When you're working with the bot, you will exclusively be using the commands bel
 ### Available to everyone
 
 * `help`: If you lose your way, you can find it using this command.
+* `links`: Show a list of all channels currently linked to this one.
 
 ### "Manage Server" server permission required
 
@@ -28,7 +29,11 @@ When you're working with the bot, you will exclusively be using the commands bel
     * You must have "Manage Server" on every server containing a channel you need to relay.
     * The bot must have "Manage Webhooks" on every channel you need to relay.
     * Every linked channel will be notified that you linked it, aside from the one you ran the command in.
-* `links`: Show a list of all channels currently linked to this one.
+* `relay <channel ID> [channel ID]`: Relay one channel to another in a one-directional link.
+    * Omit the second argument to use the channel you're running the command in.
+    * You must have "Manage Server" on every server containing a channel you need to relay.
+    * The bot must have "Manage Webhooks" on every channel you need to relay.
+    * Every linked channel will be notified that you linked it, aside from the one you ran the command in.
 * `unlink <channel ID> [channel ID]`: Unlink a pair of channels.
     * Omit the second argument to use the channel you're running the command in.
         * In this case, you only need "Manage Server" on the current channel.
@@ -37,6 +42,11 @@ When you're working with the bot, you will exclusively be using the commands bel
 * `unlink-all <channel ID>`: Completely unlink every linked channel from the specified channel.
     * You only need "Manage Server" on the channel you specified in the command.
     * Every linked channel will be notified that you unlinked it.
+* `unrelay <channel ID> [channel ID]`: Remove a one-directional relay between two channels.
+    * Omit the second argument to use the channel you're running the command in.
+        * In this case, you only need "Manage Server" on the current channel.
+    * You only need "Manage Server" on one of the channels to unlink it.
+    * Every linked channel will be notified that you unlinked it, aside from the one you ran the command in.
 
 ---
 
