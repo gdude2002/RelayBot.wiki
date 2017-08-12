@@ -24,6 +24,11 @@ When you're working with the bot, you will exclusively be using the commands bel
 * `config [option] [value]`: View or change the configuration for the current server.
     * Omit both arguments to get an overview of the server's settings.
     * Give an option but omit the value to get information on that setting and what it does.
+* `group <group name> [channel ID]`: Add a channel to a relay group.
+    * Omit the second argument to use the channel you're running the command in.
+    * You must have "Manage Server" on every server containing a channel already in the group, as well as the server containing the channel you're adding to it.
+    * The bot must have "Manage Webhooks" on every channel you need to relay.
+    * Every linked channel will be notified that you linked it, aside from the one you ran the command in.
 * `link <channel ID> [channel ID]`: Link two channels together for relaying.
     * Omit the second argument to use the channel you're running the command in.
     * You must have "Manage Server" on every server containing a channel you need to relay.
@@ -34,6 +39,10 @@ When you're working with the bot, you will exclusively be using the commands bel
     * You must have "Manage Server" on every server containing a channel you need to relay.
     * The bot must have "Manage Webhooks" on every channel you need to relay.
     * Every linked channel will be notified that you linked it, aside from the one you ran the command in.
+* `ungroup <group name> [channel ID]`: Remove a channel from a relay group.
+    * Omit the second argument to use the channel you're running the command in.
+    * You must have "Manage Server" on the server containing the channel you're removing from the group.
+    * Every linked channel will be notified that you removed the channel from the group.
 * `unlink <channel ID> [channel ID]`: Unlink a pair of channels.
     * Omit the second argument to use the channel you're running the command in.
         * In this case, you only need "Manage Server" on the current channel.
