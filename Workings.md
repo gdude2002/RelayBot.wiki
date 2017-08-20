@@ -4,11 +4,12 @@
 
 # How RelayBot Works
 
-RelayBot operats on a model with three concepts.
+RelayBot operats on a model with gour concepts.
 
-* Relayed channels - one-way relaying of one channel to another (or multiple)
-* Linked channels - two-way relaying between sets of two channels
+* Relayed channels - One-way relaying of one channel to another (or multiple)
+* Linked channels - Two-way relaying between sets of two channels
 * Grouped channels - Multi-directional relaying between a group of linked channels
+* Prefix-based relaying - One-way relaying based on messages with specific prefixes
 
 A user with the `Manage Server` permission may link a channel on one server to a channel on another server that they also have `Manage Server` on.
 
