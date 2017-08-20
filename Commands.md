@@ -35,7 +35,7 @@ When you're working with the bot, you will exclusively be using the commands bel
     * The bot must have "Manage Webhooks" on every channel you need to relay.
     * Every linked channel will be notified that you linked it, aside from the one you ran the command in.
 * `prefix <origin[|target]> <prefix> [target]`: Link two channels in a one-way relay, only for messages with a specific prefix.
-    * Omit the third argument to use the channel you're running the command in.
+    * Omit the third argument to use the channel you're running the command in as the origin.
     * You must have "Manage Server" on every server containing a channel you need to relay.
     * The bot must have "Manage Webhooks" on every channel you need to relay.
     * Every linked channel will be notified that you linked it, aside from the one you ran the command in.
